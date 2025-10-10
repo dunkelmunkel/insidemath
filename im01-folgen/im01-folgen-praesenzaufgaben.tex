@@ -18,7 +18,7 @@
 \printtitle
 
 
-\begin{aufgabe}[L-Musteranalyse]
+\begin{aufgabe}[Fo{\large L}ge]
 	Analysiert die Figurenfolge.
 	\begin{enumerate}
 		\item Wie geht es jeweils weiter? 
@@ -28,23 +28,23 @@
 	\end{enumerate}
 	
 	\begin{center}
-		\scalebox{0.8}{\begin{tikzpicture}
-				\draw (-1,0) rectangle (0,1);
+		\scalebox{0.75}{\begin{tikzpicture}
+				\draw[thick] (-1,0) rectangle (0,1);
 				\node (1N) at (-0.5,-0.5) {1. Figur};
 				
-				\draw (2,0) rectangle (3,1);
-				\draw (3,0) rectangle (4,1);
-				\draw (2,1) rectangle (3,2);
-				\draw (2,2) rectangle (3,3);
+				\draw[thick] (2,0) rectangle (3,1);
+				\draw[thick] (3,0) rectangle (4,1);
+				\draw[thick] (2,1) rectangle (3,2);
+				\draw[thick] (2,2) rectangle (3,3);
 				\node (2N) at (3,-0.5) {2. Figur};
 				
-				\draw (6,0) rectangle (7,1);
-				\draw (7,0) rectangle (8,1);
-				\draw (8,0) rectangle (9,1);
-				\draw (6,1) rectangle (7,2);
-				\draw (6,2) rectangle (7,3);
-				\draw (6,3) rectangle (7,4);
-				\draw (6,4) rectangle (7,5);
+				\draw[thick] (6,0) rectangle (7,1);
+				\draw[thick] (7,0) rectangle (8,1);
+				\draw[thick] (8,0) rectangle (9,1);
+				\draw[thick] (6,1) rectangle (7,2);
+				\draw[thick] (6,2) rectangle (7,3);
+				\draw[thick] (6,3) rectangle (7,4);
+				\draw[thick] (6,4) rectangle (7,5);
 				\node (3N) at (7.5,-0.5) {3. Figur};
 		\end{tikzpicture}}
 	\end{center}
@@ -58,14 +58,11 @@
 		\item Welche Figur besteht aus $100$ Punkten? Warum?
 		\item Gebt für die Folgen jeweils die rekursive und die geschlossene (explizite) Form an.
 	\end{enumerate}
-	
 	\begin{center}
-		\includegraphics[width=10cm]{punktemuster.png}
+		\includegraphics[width=9cm]{punktemuster.png}
 	\end{center}
 \end{aufgabe}
 
-
-\newpage
 \begin{aufgabe}[Wir addieren Nachbarn]
 	Was passiert, wenn ihr zwei aufeinander folgende
 	Dreieckszahlen miteinander addiert? Begründet das auf verschiedene Weisen (mit einem
@@ -74,16 +71,7 @@
 
 \begin{aufgabe}[Ungerade Folgen]
 	Was entdeckt ihr, wenn ihr die ungeraden Zahlen der Reihe nach von 1 an aufsummiert? Versucht, eure Beobachtung auf verschiedene Weisen zu begründen – zum Beispiel mit einer Zeichnung, mit einer passenden Formel oder auf eine andere Art.
-	
 	\[\text{Bspw.: } 1 + 3 + 5 + 7 = \dots\]
 \end{aufgabe}
-
-
-\vspace*{10mm}
-\printlicense
-
-\printsocials
-
-
 
 \end{document}
